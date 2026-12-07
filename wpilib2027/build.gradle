@@ -1,0 +1,64 @@
+plugins {
+    id 'java-library'
+}
+
+group = 'frc.swerve'
+version = '2027.1.0'
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(21)
+    }
+}
+
+// When included inside a 2027 GradleRIO robot project (pass -PuseGradleRioDeps=true or copy
+// src/main/java into the robot project), link against official WPILib 2027, CTRE Phoenix 6,
+// and ONNX Runtime artifacts. When built standalone/offline in CI, compile against src/stubs/java.
+def useRealDeps = project.hasProperty('useGradleRioDeps') && project.property('useGradleRioDeps').toString().toBoolean()
+
+sourceSets {
+    stubs {
+        java {
+            srcDirs = ['src/stubs/java']
+        }
+    }
+    main {
+        java {
+            srcDirs = ['src/main/java']
+        }
+        if (!useRealDeps) {
+            compileClasspath += sourceSets.stubs.output
+            runtimeClasspath += sourceSets.stubs.output
+        }
+    }
+    test {
+        java {
+            srcDirs = ['src/test/java']
+        }
+        if (!useRealDeps) {
+            compileClasspath += sourceSets.stubs.output
+            runtimeClasspath += sourceSets.stubs.output
+        }
+    }
+}
+
+if (useRealDeps) {
+    repositories {
+        mavenCentral()
+        maven { url = 'https://frcmaven.wpi.edu/artifactory/release/' }
+        maven { url = 'https://maven.ctr-electronics.com/release/' }
+    }
+
+    dependencies {
+        compileOnly 'org.wpilib: wpilibj-java:2027.+'
+        compileOnly 'org.wpilib: wpimath-java:2027.+'
+        compileOnly 'org.wpilib: wpiutil-java:2027.+'
+        compileOnly 'com.ctre.phoenix6:wpiapi-java:27.+'
+        implementation 'com.microsoft.onnxruntime:onnxruntime:1.20.0'
+    }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    options.compilerArgs << '-Xlint:unchecked' << '-Xlint:deprecation'
+}

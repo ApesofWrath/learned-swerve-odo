@@ -1,0 +1,53 @@
+name: x2i_27x27_low
+frame_length_x: 0.6858
+frame_width_y: 0.6858
+tube_bottom_z: 0.08889999999999999
+bumper_thickness: 0.08255
+bumper_height: 0.127
+bumper_z_bottom: 0.021589999999999998
+module_pos:
+- - 0.28575
+  - 0.28575
+- - 0.28575
+  - -0.28575
+- - -0.28575
+  - 0.28575
+- - -0.28575
+  - -0.28575
+steer_zero_offset:
+- 0.0
+- 0.0
+- 0.0
+- 0.0
+wheel_radius: 0.0508
+wheel_width: 0.038099999999999995
+tread: vex_griplock
+mass: 55.3383
+com_xyz:
+- 0.0
+- 0.0
+- 0.1342
+imu_xyz:
+- 0.0
+- -0.08889999999999999
+- 0.09652
+ballast_z: 0.1397
+spawn_height: 0.0
+drive_motor: falcon500_foc
+drive_ratio: 4.5
+couple_ratio: 1.5
+drive_efficiency: 0.92
+drive_gear_inertia: 9.38e-05
+drive_stator_limit: 75.0
+drive_supply_limit: 40.0
+steer_motor: falcon500_foc
+steer_ratio: 13.37
+steer_efficiency: 0.86
+steer_gear_inertia: 0.0004
+steer_stator_limit: 40.0
+steer_supply_limit: 25.0
+drive_kp: null
+steer_kp: null
+steer_kd: null
+urdf_path: assets/presets/x2i_27x27_low/robot.urdf
+base_link: chassis

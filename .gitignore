@@ -1,0 +1,32 @@
+# Python bytecode, packaging & test caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Isaac Sim / Hydra / training outputs, scratch variants & USD caches
+assets/**/usd/
+assets/robot_bz*/
+docs/media/candidates*/
+logs/
+outputs/
+*.kit.log
+
+# Onshape secrets & intermediate CAD exports
+onshape/.env
+onshape/*.pkl
+onshape/meshes/
+onshape/robot_raw.urdf
+onshape/**/robot_raw.urdf
+
+# OS, Java/Gradle & local artifacts
+wpilib2027/build/
+wpilib2027/.gradle/
+*.class
+.DS_Store
+claude_frc

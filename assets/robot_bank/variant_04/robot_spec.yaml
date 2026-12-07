@@ -1,0 +1,53 @@
+name: variant_04
+frame_length_x: 0.5852100253105164
+frame_width_y: 0.7565900087356567
+tube_bottom_z: 0.07421000301837921
+bumper_thickness: 0.07902000099420547
+bumper_height: 0.127
+bumper_z_bottom: 0.05333999916911125
+module_pos:
+- - 0.2245199978351593
+  - 0.30237001180648804
+- - 0.2245199978351593
+  - -0.30237001180648804
+- - -0.2245199978351593
+  - 0.30237001180648804
+- - -0.2245199978351593
+  - -0.30237001180648804
+steer_zero_offset:
+- 0.0
+- 0.0
+- 0.0
+- 0.0
+wheel_radius: 0.039650000631809235
+wheel_width: 0.04033000022172928
+tread: tpu_spiky
+mass: 48.3458
+com_xyz:
+- 0.0
+- 0.0
+- 0.1334
+imu_xyz:
+- -0.073
+- 0.1054
+- 0.0889
+ballast_z: 0.14336000382900238
+spawn_height: 0.0
+drive_motor: neo_vortex
+drive_ratio: 6.9393
+couple_ratio: 1.636
+drive_efficiency: 0.92
+drive_gear_inertia: 9.38e-05
+drive_stator_limit: 65.8
+drive_supply_limit: 35.9
+steer_motor: falcon500_foc
+steer_ratio: 14.077
+steer_efficiency: 0.85
+steer_gear_inertia: 0.0004
+steer_stator_limit: 45.7
+steer_supply_limit: 25.0
+drive_kp: null
+steer_kp: null
+steer_kd: null
+urdf_path: assets/robot_bank/variant_04/robot.urdf
+base_link: chassis

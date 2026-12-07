@@ -1,0 +1,143 @@
+arch: universal
+driving_policy: ik_baseline
+classical_frac: 0.0
+control_dt: 0.02
+env_estimator: null
+robot_bank: assets/robot_bank
+robot_spec: null
+spec_jitter: true
+field_course: false
+field_tiles: course
+command_mode: random
+data_sources:
+- arch: universal
+  driving_policy: ik_baseline
+  classical_frac: 0.0
+  control_dt: 0.02
+  env_estimator: null
+  robot_bank: assets/robot_bank
+  robot_spec: null
+  spec_jitter: true
+  field_course: false
+  field_tiles: course
+  command_mode: random
+- arch: universal
+  driving_policy: ik_baseline
+  classical_frac: 0.0
+  control_dt: 0.02
+  env_estimator: null
+  robot_bank: assets/robot_bank
+  robot_spec: null
+  spec_jitter: true
+  field_course: false
+  field_tiles: course
+  command_mode: random
+- arch: universal
+  driving_policy: ik_baseline
+  classical_frac: 0.0
+  control_dt: 0.02
+  env_estimator: null
+  robot_bank: assets/robot_bank
+  robot_spec: null
+  spec_jitter: true
+  field_course: true
+  field_tiles: course
+  command_mode: random
+- arch: universal
+  driving_policy: ik_baseline
+  classical_frac: 0.0
+  control_dt: 0.02
+  env_estimator: null
+  robot_bank: assets/robot_bank
+  robot_spec: null
+  spec_jitter: true
+  field_course: true
+  field_tiles: course
+  command_mode: random
+- arch: universal
+  driving_policy: ik_baseline
+  classical_frac: 0.0
+  control_dt: 0.02
+  env_estimator: null
+  robot_bank: assets/robot_bank
+  robot_spec: null
+  spec_jitter: true
+  field_course: true
+  field_tiles: drill
+  command_mode: lines
+- arch: universal
+  driving_policy: ik_baseline
+  classical_frac: 0.0
+  control_dt: 0.02
+  env_estimator: null
+  robot_bank: assets/robot_bank
+  robot_spec: null
+  spec_jitter: true
+  field_course: true
+  field_tiles: course
+  command_mode: lines
+- arch: universal
+  driving_policy: ik_baseline
+  classical_frac: 0.0
+  control_dt: 0.02
+  env_estimator: null
+  robot_bank: assets/robot_bank
+  robot_spec: null
+  spec_jitter: true
+  field_course: true
+  field_tiles: walls
+  command_mode: lines
+hidden_dim: 512
+num_layers: 2
+params: 2793387
+state_dim: 1026
+in_dim: 68
+param_dim: 16
+cond_dim: 64
+gru_cond_dim: 32
+base: imu_cf
+cf_alpha: 0.6
+cf_slip_threshold: 0.4
+train_ticks: 9678000
+iters: 40000
+lr: 0.0003
+amp: fp16
+geo:
+  module_pos:
+  - - 0.28022000193595886
+    - 0.2978900074958801
+  - - 0.28022000193595886
+    - -0.2978900074958801
+  - - -0.28022000193595886
+    - 0.2978900074958801
+  - - -0.28022000193595886
+    - -0.2978900074958801
+  wheel_r: 0.038100000470876694
+  max_wheel_vel: 76.58866882324219
+  couple_over_ratio: 0.0
+val_rmse:
+- 0.1628
+- 0.1553
+- 0.1234
+train_rmse:
+- 0.0824
+- 0.0802
+- 0.1283
+val_rmse_odometry:
+- 0.811
+- 0.7979
+- 0.1259
+calibration:
+  method: coverage
+  rms_z_before:
+  - 1.701
+  - 1.669
+  - 5.549
+  coverage_before:
+  - 0.672
+  - 0.669
+  - 0.786
+  logvar_offset:
+  - 0.055
+  - 0.0683
+  - -0.5137

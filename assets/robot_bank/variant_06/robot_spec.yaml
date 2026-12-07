@@ -1,0 +1,53 @@
+name: variant_06
+frame_length_x: 0.786899983882904
+frame_width_y: 0.7222999930381775
+tube_bottom_z: 0.09739000350236893
+bumper_thickness: 0.08806999772787094
+bumper_height: 0.127
+bumper_z_bottom: 0.038509998470544815
+module_pos:
+- - 0.32006001472473145
+  - 0.29409000277519226
+- - 0.32006001472473145
+  - -0.29409000277519226
+- - -0.32006001472473145
+  - 0.29409000277519226
+- - -0.32006001472473145
+  - -0.29409000277519226
+steer_zero_offset:
+- 0.0
+- 0.0
+- 0.0
+- 0.0
+wheel_radius: 0.05122999846935272
+wheel_width: 0.03807000070810318
+tread: worn
+mass: 55.2626
+com_xyz:
+- 0.0
+- 0.0
+- 0.20483
+imu_xyz:
+- 0.1273
+- -0.0
+- 0.0889
+ballast_z: 0.22302000224590302
+spawn_height: -0.0
+drive_motor: neo
+drive_ratio: 5.6584
+couple_ratio: 2.0223
+drive_efficiency: 0.92
+drive_gear_inertia: 9.38e-05
+drive_stator_limit: 68.2
+drive_supply_limit: 41.4
+steer_motor: kraken_x60_foc
+steer_ratio: 22.3624
+steer_efficiency: 0.85
+steer_gear_inertia: 0.0004
+steer_stator_limit: 38.8
+steer_supply_limit: 29.3
+drive_kp: null
+steer_kp: null
+steer_kd: null
+urdf_path: assets/robot_bank/variant_06/robot.urdf
+base_link: chassis

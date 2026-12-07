@@ -1,0 +1,53 @@
+name: maxswerve_24x24
+frame_length_x: 0.6095999999999999
+frame_width_y: 0.6095999999999999
+tube_bottom_z: 0.06985
+bumper_thickness: 0.07619999999999999
+bumper_height: 0.127
+bumper_z_bottom: 0.038099999999999995
+module_pos:
+- - 0.26034999999999997
+  - 0.26034999999999997
+- - 0.26034999999999997
+  - -0.26034999999999997
+- - -0.26034999999999997
+  - 0.26034999999999997
+- - -0.26034999999999997
+  - -0.26034999999999997
+steer_zero_offset:
+- 0.0
+- 0.0
+- 0.0
+- 0.0
+wheel_radius: 0.038099999999999995
+wheel_width: 0.038099999999999995
+tread: tpu_spiky
+mass: 39.9161
+com_xyz:
+- 0.0
+- 0.0
+- 0.10966
+imu_xyz:
+- 0.07619999999999999
+- 0.0
+- 0.08128
+ballast_z: 0.1143
+spawn_height: -0.0
+drive_motor: neo_vortex
+drive_ratio: 4.7143
+couple_ratio: 0.0
+drive_efficiency: 0.9
+drive_gear_inertia: 9.38e-05
+drive_stator_limit: 65.0
+drive_supply_limit: 40.0
+steer_motor: neo550
+steer_ratio: 46.42
+steer_efficiency: 0.84
+steer_gear_inertia: 0.0004
+steer_stator_limit: 30.0
+steer_supply_limit: 20.0
+drive_kp: null
+steer_kp: null
+steer_kd: null
+urdf_path: assets/presets/maxswerve_24x24/robot.urdf
+base_link: chassis

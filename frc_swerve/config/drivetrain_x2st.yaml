@@ -1,0 +1,65 @@
+# 26" x 26" swerve drivetrain on WCP Swerve X2St (Thin) modules + CTRE Pigeon 2.0,
+# ballasted to a total robot mass. Built by scripts/build_drivetrain.py into an
+# onshape-to-robot-style URDF, then post-processed like a real Onshape import.
+#
+# Units: inches / pounds (FRC-native), converted to SI by the builder.
+# Sources (2026-10): WCP X2S docs (general specs, ratio options, ratio kits, layout drawing
+# rev 10/22/2024), CTR store pages. "est" = no published number, estimated from geometry.
+
+total_mass_lb: 130.0           # everything below + ballast = this
+
+frame:
+  size: 26.0                   # outer frame perimeter, square [in]
+  tube: {height: 2.0, width: 1.0, wall: 0.0625}   # 2x1x1/16 6061 tube, stood 2" tall
+  tube_bottom_z: 3.375         # bottom of frame tube above floor (X2St drawing)
+
+module:                        # WCP Swerve X2St, right/left-hand pairs, corner mount
+  axis_inset: 2.0              # steering axis from each frame edge (drawing: 2.000 x 2.000)
+  wheel_diameter: 3.5
+  wheel_width: 1.75
+  mass_no_motors_lb: 3.82      # with CANcoder, molded hub + high-grip tread (WCP general specs)
+  wheel:                       # spins with the wheel
+    hub_lb: 0.300              # WCP-1621 molded hub pair
+    tread_lb: 0.183            # WCP-1622 molded high-grip tread
+    extra_lb: 0.08             # est: wheel bevel gear + bearings + axle hardware
+  azimuth_lb: 1.00             # est: fork / bevel housing + 74T 7075 steering gear (rotates when steering)
+  # the rest of mass_no_motors_lb is static (plates, standoffs, bearing, pinion/spur stage, encoder)
+  static_box: [4.5, 4.5, 2.6]  # envelope of the static part, x/y from the corner, height [in]
+  static_z: 4.7                # center height of the static part above floor [in]
+  azimuth_z: 2.6               # COM height of the azimuth part [in]
+
+motors:
+  drive: {model: kraken_x60_foc, mass_lb: 1.2, diameter: 2.36, length: 3.0}  # hangs below top plate
+  steer: {model: kraken_x44_foc, mass_lb: 0.75, diameter: 1.87, length: 2.4}
+  # motor axis positions from the steering axis in the module frame: u = inward along the
+  # module's 7.188" side, v = inward along the 4.5" side (RH as drawn, LH mirrored).
+  # Measured off the X2St layout drawing (rev 10/22/2024), +-0.1".
+  drive_xy: [3.9, -0.27]
+  steer_xy: [2.25, 1.48]
+  z: 3.4
+
+gearing:                       # WCP X2S ratio table (X2 set, 18t pinion)
+  first_stage: [18, 28]        # pinion -> spur on the coaxial drive shaft
+  bevel: 3.0                   # coaxial shaft -> wheel (overall/first stage = 3.00 for every set)
+  # azimuth/drive coupling = first stage (drive shaft is coaxial with the steering axis, so
+  # turning the azimuth against a held shaft rolls the wheel by 1/bevel). Derived, not published:
+  # verify on the robot by turning a module by hand with the drive motor in brake mode.
+  steer_ratio: 25.9            # 8t pinion on Kraken X44, same for all X2S configs
+  # inertia of parts spinning at intermediate speeds (est: pocketed steel 20DP gears + 3/8 hex)
+  drive_shaft_inertia: 8.0e-6  # spur + bevel pinion + shaft, at coaxial-shaft speed [kg m^2]
+  drive_pinion_inertia: 1.0e-6 # at motor speed [kg m^2]
+  steer_gear_inertia: 4.0e-4   # idler + cluster reflected to the azimuth [kg m^2]
+
+pigeon:                        # CTRE Pigeon 2.0
+  mass_g: 30.39
+  xyz: [0.0, 0.0, 3.6]         # robot center on the belly pan [in]
+
+ballast:                       # bulk mass that brings the robot to total_mass_lb
+  size: [20.0, 20.0, 2.0]      # [in], centered on the robot
+  z: 4.5                       # center height above floor [in]: lying on the belly pan.
+                               # Raise it to emulate a superstructure (higher CG, tippier).
+
+bumpers:                       # collision only (mass is part of the ballast)
+  thickness: 3.25              # noodle + plywood + fabric, per side [in]
+  height: 5.0
+  z_bottom: 2.5                # 2025-26 rule: bumpers must cover the 2.5-5.75 in zone -> 2.5 in max legal ground clearance

@@ -1,0 +1,15 @@
+# FRC brushless motor constants at 12 V (same numbers as WPILib DCMotor / ReCalc).
+# rotor_inertia is an estimate unless noted - it matters a lot: reflected to the output
+# by ratio^2 (co-simulated upstream of the gear mesh), it usually dominates the wheel's own inertia.
+#   stall_torque [N m], stall_current [A], free_current [A], free_speed [rpm], rotor_inertia [kg m^2]
+
+# Krakens: CTRE dyno data via WPILib DCMotor (allwpilib main, 2026).
+kraken_x60:      {stall_torque: 7.157, stall_current: 374.4, free_current: 2.0, free_speed: 6065.0, rotor_inertia: 6.0e-5}
+kraken_x60_foc:  {stall_torque: 9.362, stall_current: 476.1, free_current: 2.0, free_speed: 5785.0, rotor_inertia: 6.0e-5}
+kraken_x44:      {stall_torque: 4.113, stall_current: 279.1, free_current: 2.0, free_speed: 7758.0, rotor_inertia: 3.0e-5}
+kraken_x44_foc:  {stall_torque: 5.011, stall_current: 329.2, free_current: 2.0, free_speed: 7368.0, rotor_inertia: 3.0e-5}
+falcon500:       {stall_torque: 4.69, stall_current: 257.0, free_current: 1.5, free_speed: 6380.0, rotor_inertia: 5.0e-5}
+falcon500_foc:   {stall_torque: 5.84, stall_current: 304.0, free_current: 1.5, free_speed: 6080.0, rotor_inertia: 5.0e-5}
+neo:             {stall_torque: 2.6,  stall_current: 105.0, free_current: 1.8, free_speed: 5676.0, rotor_inertia: 5.0e-5}
+neo_vortex:      {stall_torque: 3.6,  stall_current: 211.0, free_current: 3.6, free_speed: 6784.0, rotor_inertia: 4.0e-5}
+neo550:          {stall_torque: 0.97, stall_current: 100.0, free_current: 1.4, free_speed: 11000.0, rotor_inertia: 1.0e-5}

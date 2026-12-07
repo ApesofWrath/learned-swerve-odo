@@ -1,0 +1,48 @@
+# FRC field carpet: Shaw Floors / Philadelphia Commercial "Neyland II 20", 66561 Medallion
+# (Game Manual 5.2). Level-loop, 20 oz/yd^2 face weight, solution-dyed olefin (polypropylene),
+# 52.8 oz/yd^2 total, ~1/10 gauge. Discontinued by Shaw; FIRST continues using existing stock.
+#
+# Physics model (PhysX):
+#  * The carpet material has mu = 1.0 with friction_combine_mode = multiply, so the effective
+#    coefficient of every contact is exactly the TREAD value below. Carpet "friction" > 1 is
+#    tread interlocking with loops, so it is a property of the tread/carpet pair - calibrate it
+#    per tread with a pull test on real carpet and put the measurement here.
+#  * Pile compression is a compliant contact (spring-damper). Level-loop at 20 oz compresses
+#    roughly 1-2 mm under a ~150 N wheel load -> k ~ 1e5 N/m. Unmeasured: calibrate if needed.
+#  * Rolling resistance and azimuth scrub are applied as joint torques by the env
+#    (see robot.yaml:losses) because a rigid contact solver does not produce them.
+#  * Pile-direction anisotropy is real for loop carpet but unmeasured for FRC; it is
+#    emulated as a small drag along a random per-env pile direction (anisotropy below,
+#    as a fraction of robot weight). Robots "drifting with the grain" is the visible effect.
+
+carpet:
+  static_friction: 1.0
+  dynamic_friction: 1.0
+  restitution: 0.0
+  compliant_contact_stiffness: 1.0e+5  # [N/m]  0 = rigid
+  compliant_contact_damping: 1.5e+3    # [N s/m]
+  anisotropy: [0.0, 0.01]              # pile-direction drag, fraction of weight (0.01 ~ 5.6 N for 57 kg)
+  color: [0.29, 0.30, 0.31]            # "Medallion": dark, cool, flecked grey (eyeballed, sample from photos)
+
+# Effective mu on FRC carpet, [min, max] for domain randomization. Sources are Chief Delphi /
+# vendor numbers, none measured on Neyland II specifically - replace with your own pull tests.
+treads:
+  blue_nitrile:   {static: [1.10, 1.30], dynamic: [0.95, 1.15]}   # IFI Wedgetop ~1.2, Roughtop ~1.3
+  black_nitrile:  {static: [1.35, 1.55], dynamic: [1.15, 1.35]}   # 3847 measured 1.54
+  colson:         {static: [0.95, 1.10], dynamic: [0.85, 1.00]}
+  tpu_spiky:      {static: [1.05, 1.30], dynamic: [0.90, 1.15]}   # REV MAXSwerve spiky, no published number
+  vex_griplock:   {static: [1.10, 1.35], dynamic: [0.95, 1.20]}
+  wcp_molded_high_grip: {static: [1.05, 1.30], dynamic: [0.90, 1.15]}   # WCP-1622, no published number
+  worn:           {static: [0.85, 1.00], dynamic: [0.75, 0.90]}   # end-of-event tread
+
+# Bumper (sail cloth: tight, calendered woven polyester) sliding on the polycarbonate field wall /
+# field elements. The bumper collider uses this material with "average" combining, and walls use the
+# carpet material above (mu 1.0, "multiply", which outranks average), so a bumper-on-wall contact has
+# exactly these values. No published measurement found for this pair (estimates: fabric sim
+# software uses 0.5-0.65 for intermediate-roughness polyester fabrics; rigid PC/polymer pairs
+# ~0.17); replace with a pull test (drag a weighted bumper section across a polycarbonate panel).
+# Bumper-on-carpet contacts (rare: tipping, BUMP ramps) also get these values.
+bumper:
+  baseline: {static: 0.40, dynamic: 0.30}
+  randomize: {static: [0.30, 0.55], dynamic: [0.20, 0.45]}   # per env at startup
+

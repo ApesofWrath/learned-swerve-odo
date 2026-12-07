@@ -1,0 +1,19 @@
+n_variants: 16
+seed: 0
+variants:
+- variant_00
+- variant_01
+- variant_02
+- variant_03
+- variant_04
+- variant_05
+- variant_06
+- variant_07
+- variant_08
+- variant_09
+- variant_10
+- variant_11
+- variant_12
+- variant_13
+- variant_14
+- variant_15

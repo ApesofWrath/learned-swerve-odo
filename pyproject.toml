@@ -1,0 +1,36 @@
+[project]
+name = "frc_swerve"
+version = "0.1.0"
+description = "Physics-grounded FRC swerve drive simulation, universal state estimation, and residual RL control in Isaac Lab"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy",
+    "pyyaml",
+    "onshape-to-robot>=1.8",
+]
+
+[project.optional-dependencies]
+onnx = [
+    "onnx>=1.15",
+    "onnxruntime>=1.17",
+]
+deploy = [
+    "msgpack>=1.0",
+    "numpy",
+    "onnxruntime>=1.17",
+    "pyyaml",
+]
+dev = [
+    "pytest>=8.0",
+]
+
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["frc_swerve*"]
+
+[tool.setuptools.package-data]
+frc_swerve = ["config/*.yaml"]

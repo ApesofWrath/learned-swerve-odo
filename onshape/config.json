@@ -1,0 +1,34 @@
+{
+    // onshape-to-robot >= 1.8 config. Credentials come from onshape/.env (see .env.example).
+    // Point this at the SIM top-level assembly (see docs/ONSHAPE_SETUP.md), not the master CAD.
+    "url": "https://cad.onshape.com/documents/<DOC_ID>/w/<WORKSPACE_ID>/e/<ELEMENT_ID>",
+    "output_format": "urdf",
+    "output_filename": "robot_raw",
+    "assets_directory": "meshes",
+    "robot_name": "swerve",
+
+    // Steer and drive both spin forever. onshape-to-robot would otherwise write +-pi limits
+    // on any revolute mate without Onshape limits, and a 10 rad/s default velocity limit.
+    "joint_properties": {
+        "default": {"max_velocity": 1000, "max_effort": 1000},
+        "steer_*": {"type": "continuous"},
+        "drive_*": {"type": "continuous"}
+    },
+
+    // Visual meshes only matter for rendering; collisions are replaced by primitives
+    // in post-processing, so keep the download small.
+    "merge_stls": true,
+    "simplify_stls": true,
+    "max_stl_size": 1,
+
+    // Ignore hardware/cosmetics for geometry (mass is still counted).
+    "ignore": {
+        "*screw*": "all",
+        "*bolt*": "all",
+        "*nut*": "all",
+        "*rivet*": "all",
+        "*washer*": "all"
+    }
+    // Post-processing (-> assets/robot/robot.urdf + robot_meta.yaml) is run by
+    // scripts/import_onshape.py, so it also works on a cached --convert.
+}

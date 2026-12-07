@@ -1,0 +1,53 @@
+name: variant_14
+frame_length_x: 0.7369199991226196
+frame_width_y: 0.7399399876594543
+tube_bottom_z: 0.08997000008821487
+bumper_thickness: 0.07767000049352646
+bumper_height: 0.127
+bumper_z_bottom: 0.04715999960899353
+module_pos:
+- - 0.31106001138687134
+  - 0.30110999941825867
+- - 0.31106001138687134
+  - -0.30110999941825867
+- - -0.31106001138687134
+  - 0.30110999941825867
+- - -0.31106001138687134
+  - -0.30110999941825867
+steer_zero_offset:
+- 0.0
+- 0.0
+- 0.0
+- 0.0
+wheel_radius: 0.047520000487565994
+wheel_width: 0.03830000013113022
+tread: wcp_molded_high_grip
+mass: 61.7811
+com_xyz:
+- 0.0
+- 0.0
+- 0.12902
+imu_xyz:
+- -0.1234
+- -0.0334
+- 0.0889
+ballast_z: 0.13237999379634857
+spawn_height: 0.0
+drive_motor: kraken_x60_foc
+drive_ratio: 5.8735
+couple_ratio: 1.7668
+drive_efficiency: 0.92
+drive_gear_inertia: 9.38e-05
+drive_stator_limit: 60.1
+drive_supply_limit: 41.4
+steer_motor: kraken_x44_foc
+steer_ratio: 27.1458
+steer_efficiency: 0.85
+steer_gear_inertia: 0.0004
+steer_stator_limit: 47.3
+steer_supply_limit: 27.3
+drive_kp: null
+steer_kp: null
+steer_kd: null
+urdf_path: assets/robot_bank/variant_14/robot.urdf
+base_link: chassis

@@ -1,0 +1,53 @@
+name: mk4n_l3_30x24
+frame_length_x: 0.762
+frame_width_y: 0.6095999999999999
+tube_bottom_z: 0.08889999999999999
+bumper_thickness: 0.08255
+bumper_height: 0.127
+bumper_z_bottom: 0.05715
+module_pos:
+- - 0.314325
+  - 0.23812499999999998
+- - 0.314325
+  - -0.23812499999999998
+- - -0.314325
+  - 0.23812499999999998
+- - -0.314325
+  - -0.23812499999999998
+steer_zero_offset:
+- 0.0
+- 0.0
+- 0.0
+- 0.0
+wheel_radius: 0.0508
+wheel_width: 0.038099999999999995
+tread: blue_nitrile
+mass: 61.235
+com_xyz:
+- 0.0
+- 0.0
+- 0.19868
+imu_xyz:
+- -0.1143
+- 0.07619999999999999
+- 0.10668
+ballast_z: 0.21589999999999998
+spawn_height: 0.0
+drive_motor: kraken_x60_foc
+drive_ratio: 5.3571
+couple_ratio: 3.125
+drive_efficiency: 0.92
+drive_gear_inertia: 9.38e-05
+drive_stator_limit: 90.0
+drive_supply_limit: 45.0
+steer_motor: kraken_x60_foc
+steer_ratio: 18.75
+steer_efficiency: 0.88
+steer_gear_inertia: 0.0004
+steer_stator_limit: 40.0
+steer_supply_limit: 30.0
+drive_kp: null
+steer_kp: null
+steer_kd: null
+urdf_path: assets/presets/mk4n_l3_30x24/robot.urdf
+base_link: chassis

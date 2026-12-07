@@ -1,0 +1,53 @@
+name: variant_05
+frame_length_x: 0.714709997177124
+frame_width_y: 0.6642699837684631
+tube_bottom_z: 0.08807999640703201
+bumper_thickness: 0.08566000312566757
+bumper_height: 0.127
+bumper_z_bottom: 0.024059999734163284
+module_pos:
+- - 0.3048200011253357
+  - 0.28018999099731445
+- - 0.3048200011253357
+  - -0.28018999099731445
+- - -0.3048200011253357
+  - 0.28018999099731445
+- - -0.3048200011253357
+  - -0.28018999099731445
+steer_zero_offset:
+- 0.0
+- 0.0
+- 0.0
+- 0.0
+wheel_radius: 0.0465800017118454
+wheel_width: 0.04253000020980835
+tread: vex_griplock
+mass: 59.6473
+com_xyz:
+- 0.0
+- 0.0
+- 0.16391
+imu_xyz:
+- -0.1146
+- 0.0225
+- 0.0889
+ballast_z: 0.1734199970960617
+spawn_height: 0.0
+drive_motor: falcon500
+drive_ratio: 3.9682
+couple_ratio: 3.2297
+drive_efficiency: 0.92
+drive_gear_inertia: 9.38e-05
+drive_stator_limit: 71.2
+drive_supply_limit: 39.5
+steer_motor: kraken_x44_foc
+steer_ratio: 13.5907
+steer_efficiency: 0.85
+steer_gear_inertia: 0.0004
+steer_stator_limit: 34.0
+steer_supply_limit: 30.1
+drive_kp: null
+steer_kp: null
+steer_kd: null
+urdf_path: assets/robot_bank/variant_05/robot.urdf
+base_link: chassis

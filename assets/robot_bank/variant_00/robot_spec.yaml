@@ -1,0 +1,53 @@
+name: variant_00
+frame_length_x: 0.6807399988174438
+frame_width_y: 0.7045999765396118
+tube_bottom_z: 0.0711200013756752
+bumper_thickness: 0.08696000277996063
+bumper_height: 0.127
+bumper_z_bottom: 0.03499000146985054
+module_pos:
+- - 0.28022000193595886
+  - 0.2978900074958801
+- - 0.28022000193595886
+  - -0.2978900074958801
+- - -0.28022000193595886
+  - 0.2978900074958801
+- - -0.28022000193595886
+  - -0.2978900074958801
+steer_zero_offset:
+- 0.0
+- 0.0
+- 0.0
+- 0.0
+wheel_radius: 0.038100000470876694
+wheel_width: 0.036559998989105225
+tread: wcp_molded_high_grip
+mass: 56.1051
+com_xyz:
+- 0.0
+- 0.0
+- 0.20309
+imu_xyz:
+- 0.0643
+- 0.0122
+- 0.0889
+ballast_z: 0.22493000328540802
+spawn_height: 0.0
+drive_motor: neo
+drive_ratio: 7.7608
+couple_ratio: 1.1147
+drive_efficiency: 0.92
+drive_gear_inertia: 9.38e-05
+drive_stator_limit: 67.8
+drive_supply_limit: 49.0
+steer_motor: neo_vortex
+steer_ratio: 25.1617
+steer_efficiency: 0.85
+steer_gear_inertia: 0.0004
+steer_stator_limit: 42.1
+steer_supply_limit: 32.2
+drive_kp: null
+steer_kp: null
+steer_kd: null
+urdf_path: assets/robot_bank/variant_00/robot.urdf
+base_link: chassis

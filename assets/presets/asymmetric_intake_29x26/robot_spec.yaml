@@ -1,0 +1,53 @@
+name: asymmetric_intake_29x26
+frame_length_x: 0.7365999999999999
+frame_width_y: 0.6604
+tube_bottom_z: 0.08889999999999999
+bumper_thickness: 0.08255
+bumper_height: 0.127
+bumper_z_bottom: 0.06095999999999999
+module_pos:
+- - 0.2413
+  - 0.2667
+- - 0.2413
+  - -0.2667
+- - -0.30479999999999996
+  - 0.2667
+- - -0.30479999999999996
+  - -0.2667
+steer_zero_offset:
+- 0.0
+- 0.0
+- 0.0
+- 0.0
+wheel_radius: 0.0508
+wheel_width: 0.038099999999999995
+tread: colson
+mass: 57.1527
+com_xyz:
+- 0.0
+- 0.0
+- 0.15625
+imu_xyz:
+- -0.0508
+- 0.0508
+- 0.1016
+ballast_z: 0.1651
+spawn_height: 0.0
+drive_motor: kraken_x60_foc
+drive_ratio: 6.12
+couple_ratio: 3.5714
+drive_efficiency: 0.92
+drive_gear_inertia: 9.38e-05
+drive_stator_limit: 80.0
+drive_supply_limit: 40.0
+steer_motor: kraken_x44_foc
+steer_ratio: 21.4286
+steer_efficiency: 0.88
+steer_gear_inertia: 0.0004
+steer_stator_limit: 40.0
+steer_supply_limit: 30.0
+drive_kp: null
+steer_kp: null
+steer_kd: null
+urdf_path: assets/presets/asymmetric_intake_29x26/robot.urdf
+base_link: chassis

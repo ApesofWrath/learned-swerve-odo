@@ -1,0 +1,84 @@
+# Configurable COTS FRC swerve robot presets (SI / inch-lb hybrid via RobotSpec).
+# Used via `env.robot_spec=<preset_name>` or `--robot_spec <preset_name>`.
+# Includes both common match archetypes and held-out OOD morphologies for estimator evaluation.
+
+x2st_26x26:
+  description: "26x26 in square, WCP Swerve X2St (X2-18t, 4.67:1), 3.5 in wheels, Kraken X60/X44 FOC, 130 lb, 2.5 in bumper clearance (default baseline)"
+  total_mass_lb: 130.0
+  frame: {length_in: 26.0, width_in: 26.0, tube_bottom_z_in: 3.375}
+  module: {inset_x_in: 2.0, inset_y_in: 2.0, wheel_diameter_in: 3.5, wheel_width_in: 1.75, tread: wcp_molded_high_grip}
+  bumpers: {thickness_in: 3.25, height_in: 5.0, z_bottom_in: 2.5}
+  ballast: {z_in: 4.5}
+  imu_xyz_in: [0.0, 0.0, 3.6]
+  drive: {motor: kraken_x60_foc, ratio: 4.6667, couple_ratio: 1.5556, efficiency: 0.92, stator_limit: 80.0, supply_limit: 40.0}
+  steer: {motor: kraken_x44_foc, ratio: 25.9, efficiency: 0.85, stator_limit: 40.0, supply_limit: 30.0}
+
+mk4i_l2_28x28:
+  description: "28x28 in square, SDS MK4i L2 (6.75:1, couple 3.57:1), 4.0 in black nitrile wheels, Kraken X60 FOC drive & steer, 132 lb, 2.0 in bumper clearance"
+  total_mass_lb: 132.0
+  frame: {length_in: 28.0, width_in: 28.0, tube_bottom_z_in: 3.5}
+  module: {inset_x_in: 2.625, inset_y_in: 2.625, wheel_diameter_in: 4.0, wheel_width_in: 1.5, tread: black_nitrile}
+  bumpers: {thickness_in: 3.25, height_in: 5.0, z_bottom_in: 2.0}
+  ballast: {z_in: 6.0}
+  imu_xyz_in: [2.0, -1.5, 4.0]
+  drive: {motor: kraken_x60_foc, ratio: 6.75, couple_ratio: 3.5714, efficiency: 0.92, stator_limit: 80.0, supply_limit: 45.0}
+  steer: {motor: kraken_x60_foc, ratio: 21.4286, efficiency: 0.88, stator_limit: 40.0, supply_limit: 30.0}
+
+mk4i_l1_28x28:
+  description: "28x28 in square, SDS MK4i L1 high-torque/low-speed (8.14:1, couple 3.57:1 -> 12.1 ft/s free speed), 4.0 in Colson wheels, NEO drive & steer, 128 lb"
+  total_mass_lb: 128.0
+  frame: {length_in: 28.0, width_in: 28.0, tube_bottom_z_in: 3.5}
+  module: {inset_x_in: 2.625, inset_y_in: 2.625, wheel_diameter_in: 4.0, wheel_width_in: 1.5, tread: colson}
+  bumpers: {thickness_in: 3.25, height_in: 5.0, z_bottom_in: 2.25}
+  ballast: {z_in: 5.5}
+  imu_xyz_in: [1.5, 2.5, 3.8]
+  drive: {motor: neo, ratio: 8.14, couple_ratio: 3.5714, efficiency: 0.92, stator_limit: 60.0, supply_limit: 40.0}
+  steer: {motor: neo, ratio: 21.4286, efficiency: 0.88, stator_limit: 35.0, supply_limit: 25.0}
+
+mk4n_l3_30x24:
+  description: "30x24 in rectangular, SDS MK4n L3+ (5.36:1, couple 3.125:1), 4.0 in blue nitrile wheels, Kraken X60 FOC, 135 lb, high 8.5 in CG, off-center IMU"
+  total_mass_lb: 135.0
+  frame: {length_in: 30.0, width_in: 24.0, tube_bottom_z_in: 3.5}
+  module: {inset_x_in: 2.625, inset_y_in: 2.625, wheel_diameter_in: 4.0, wheel_width_in: 1.5, tread: blue_nitrile}
+  bumpers: {thickness_in: 3.25, height_in: 5.0, z_bottom_in: 2.25}
+  ballast: {z_in: 8.5}
+  imu_xyz_in: [-4.5, 3.0, 4.2]
+  drive: {motor: kraken_x60_foc, ratio: 5.3571, couple_ratio: 3.125, efficiency: 0.92, stator_limit: 90.0, supply_limit: 45.0}
+  steer: {motor: kraken_x60_foc, ratio: 18.75, efficiency: 0.88, stator_limit: 40.0, supply_limit: 30.0}
+
+maxswerve_24x24:
+  description: "24x24 in compact, REV MAXSwerve Medium (4.71:1, zero coupling), 3.0 in spiky TPU wheels, NEO Vortex + NEO 550, 88 lb lightweight, 1.5 in bumper clearance"
+  total_mass_lb: 88.0
+  frame: {length_in: 24.0, width_in: 24.0, tube_bottom_z_in: 2.75}
+  module: {inset_x_in: 1.75, inset_y_in: 1.75, wheel_diameter_in: 3.0, wheel_width_in: 1.5, tread: tpu_spiky}
+  bumpers: {thickness_in: 3.0, height_in: 5.0, z_bottom_in: 1.5}
+  ballast: {z_in: 4.5}
+  imu_xyz_in: [3.0, 0.0, 3.2]
+  drive: {motor: neo_vortex, ratio: 4.7143, couple_ratio: 0.0, efficiency: 0.90, stator_limit: 65.0, supply_limit: 40.0}
+  steer: {motor: neo550, ratio: 46.42, efficiency: 0.84, stator_limit: 30.0, supply_limit: 20.0}
+
+x2i_27x27_low:
+  description: "27x27 in square, WCP Swerve X2i (X3-16t, 4.50:1, couple 1.50:1), 4.0 in Griplock wheels, Falcon 500 FOC, 122 lb, 0.85 in low bumpers"
+  total_mass_lb: 122.0
+  frame: {length_in: 27.0, width_in: 27.0, tube_bottom_z_in: 3.5}
+  module: {inset_x_in: 2.25, inset_y_in: 2.25, wheel_diameter_in: 4.0, wheel_width_in: 1.5, tread: vex_griplock}
+  bumpers: {thickness_in: 3.25, height_in: 5.0, z_bottom_in: 0.85}
+  ballast: {z_in: 5.5}
+  imu_xyz_in: [0.0, -3.5, 3.8]
+  drive: {motor: falcon500_foc, ratio: 4.50, couple_ratio: 1.50, efficiency: 0.92, stator_limit: 75.0, supply_limit: 40.0}
+  steer: {motor: falcon500_foc, ratio: 13.37, efficiency: 0.86, stator_limit: 40.0, supply_limit: 25.0}
+
+asymmetric_intake_29x26:
+  description: "29x26 in rectangular with front intake cutout (front modules shifted back 2.5 in), MK4i L3 (6.12:1), 4.0 in Colson wheels, 126 lb"
+  total_mass_lb: 126.0
+  frame: {length_in: 29.0, width_in: 26.0, tube_bottom_z_in: 3.5}
+  module:
+    positions_in: [[9.5, 10.5], [9.5, -10.5], [-12.0, 10.5], [-12.0, -10.5]]
+    wheel_diameter_in: 4.0
+    wheel_width_in: 1.5
+    tread: colson
+  bumpers: {thickness_in: 3.25, height_in: 5.0, z_bottom_in: 2.4}
+  ballast: {z_in: 6.5}
+  imu_xyz_in: [-2.0, 2.0, 4.0]
+  drive: {motor: kraken_x60_foc, ratio: 6.12, couple_ratio: 3.5714, efficiency: 0.92, stator_limit: 80.0, supply_limit: 40.0}
+  steer: {motor: kraken_x44_foc, ratio: 21.4286, efficiency: 0.88, stator_limit: 40.0, supply_limit: 30.0}

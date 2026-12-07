@@ -1,0 +1,53 @@
+name: variant_12
+frame_length_x: 0.6338099837303162
+frame_width_y: 0.7246900200843811
+tube_bottom_z: 0.08156000077724457
+bumper_thickness: 0.08623000234365463
+bumper_height: 0.127
+bumper_z_bottom: 0.032329998910427094
+module_pos:
+- - 0.2645600140094757
+  - 0.3001300096511841
+- - 0.2645600140094757
+  - -0.3001300096511841
+- - -0.2645600140094757
+  - 0.3001300096511841
+- - -0.2645600140094757
+  - -0.3001300096511841
+steer_zero_offset:
+- 0.0
+- 0.0
+- 0.0
+- 0.0
+wheel_radius: 0.04332000017166138
+wheel_width: 0.0357000008225441
+tread: vex_griplock
+mass: 41.6153
+com_xyz:
+- 0.0
+- 0.0
+- 0.17242
+imu_xyz:
+- 0.0354
+- 0.1285
+- 0.0889
+ballast_z: 0.19460000097751617
+spawn_height: 0.0
+drive_motor: neo_vortex
+drive_ratio: 6.8737
+couple_ratio: 3.2672
+drive_efficiency: 0.92
+drive_gear_inertia: 9.38e-05
+drive_stator_limit: 55.3
+drive_supply_limit: 40.5
+steer_motor: neo_vortex
+steer_ratio: 17.184
+steer_efficiency: 0.85
+steer_gear_inertia: 0.0004
+steer_stator_limit: 46.4
+steer_supply_limit: 28.3
+drive_kp: null
+steer_kp: null
+steer_kd: null
+urdf_path: assets/robot_bank/variant_12/robot.urdf
+base_link: chassis

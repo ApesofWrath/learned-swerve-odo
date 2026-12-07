@@ -1,0 +1,422 @@
+<?xml version='1.0' encoding='utf-8'?>
+<robot name="variant_03">
+  <link name="chassis">
+    <inertial>
+      <origin xyz="0.000881922 -3.05981e-05 0.186236" rpy="0 0 0" />
+      <mass value="49.5606" />
+      <inertia ixx="1.49346" ixy="2.89918e-05" ixz="0.00400403" iyy="1.18165" iyz="-0.000147606" izz="2.48242" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0.31699 0.10248" />
+      <geometry>
+        <box size="0.38304 0.0254 0.0508" />
+      </geometry>
+      <material name="alu">
+        <color rgba="0.75 0.75 0.78 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 -0.31699 0.10248" />
+      <geometry>
+        <box size="0.38304 0.0254 0.0508" />
+      </geometry>
+      <material name="alu">
+        <color rgba="0.75 0.75 0.78 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.29312 0 0.10248" />
+      <geometry>
+        <box size="0.0254 0.43078 0.0508" />
+      </geometry>
+      <material name="alu">
+        <color rgba="0.75 0.75 0.78 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.29312 0 0.10248" />
+      <geometry>
+        <box size="0.0254 0.43078 0.0508" />
+      </geometry>
+      <material name="alu">
+        <color rgba="0.75 0.75 0.78 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.24012 0.25179 0.14185" />
+      <geometry>
+        <box size="0.10668 0.10668 0.00635" />
+      </geometry>
+      <material name="alu">
+        <color rgba="0.75 0.75 0.78 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.15757 0.26449 0.07962" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.029972" length="0.07874" />
+      </geometry>
+      <material name="motor">
+        <color rgba="0.1 0.1 0.12 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.19313 0.22258 0.07962" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.029972" length="0.05842" />
+      </geometry>
+      <material name="motor">
+        <color rgba="0.1 0.1 0.12 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.24012 -0.25179 0.14185" />
+      <geometry>
+        <box size="0.10668 0.10668 0.00635" />
+      </geometry>
+      <material name="alu">
+        <color rgba="0.75 0.75 0.78 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.15757 -0.26449 0.07962" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.029972" length="0.07874" />
+      </geometry>
+      <material name="motor">
+        <color rgba="0.1 0.1 0.12 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.19313 -0.22258 0.07962" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.029972" length="0.05842" />
+      </geometry>
+      <material name="motor">
+        <color rgba="0.1 0.1 0.12 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.22836 0.25179 0.14185" />
+      <geometry>
+        <box size="0.10668 0.10668 0.00635" />
+      </geometry>
+      <material name="alu">
+        <color rgba="0.75 0.75 0.78 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.14581 0.26449 0.07962" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.029972" length="0.07874" />
+      </geometry>
+      <material name="motor">
+        <color rgba="0.1 0.1 0.12 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.18137 0.22258 0.07962" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.029972" length="0.05842" />
+      </geometry>
+      <material name="motor">
+        <color rgba="0.1 0.1 0.12 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.22836 -0.25179 0.14185" />
+      <geometry>
+        <box size="0.10668 0.10668 0.00635" />
+      </geometry>
+      <material name="alu">
+        <color rgba="0.75 0.75 0.78 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.14581 -0.26449 0.07962" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.029972" length="0.07874" />
+      </geometry>
+      <material name="motor">
+        <color rgba="0.1 0.1 0.12 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.18137 -0.22258 0.07962" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.029972" length="0.05842" />
+      </geometry>
+      <material name="motor">
+        <color rgba="0.1 0.1 0.12 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.02 -0.0499 0.0889" />
+      <geometry>
+        <box size="0.06 0.05 0.02" />
+      </geometry>
+      <material name="orange">
+        <color rgba="0.95 0.45 0.1 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 0 0.20467" />
+      <geometry>
+        <box size="0.45924 0.50698 0.0508" />
+      </geometry>
+      <material name="ballast">
+        <color rgba="0.55 0.35 0.2 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0.08509" rpy="0 0 0" />
+      <geometry>
+        <box size="0.77766 0.8254 0.127" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="azimuth_fl">
+    <inertial>
+      <origin xyz="0 0 -0.01905" rpy="0 0 0" />
+      <mass value="0.444995" />
+      <inertia ixx="0.000299534" ixy="0" ixz="0" iyy="0.000323458" iyz="0" izz="0.000299534" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0.02286 -0.01905" />
+      <geometry>
+        <box size="0.06096 0.00762 0.0508" />
+      </geometry>
+      <material name="dark">
+        <color rgba="0.15 0.15 0.15 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 -0.02286 -0.01905" />
+      <geometry>
+        <box size="0.06096 0.00762 0.0508" />
+      </geometry>
+      <material name="dark">
+        <color rgba="0.15 0.15 0.15 1" />
+      </material>
+    </visual>
+  </link>
+  <link name="wheel_fl">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="0.201336" />
+      <inertia ixx="9.83083e-05" ixy="0" ixz="0" iyy="0.000147661" iyz="0" izz="9.83083e-05" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="1.5708 0 0" />
+      <geometry>
+        <cylinder radius="0.04108" length="0.04103" />
+      </geometry>
+      <material name="tread">
+        <color rgba="0.05 0.05 0.05 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <sphere radius="0.04108" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="steer_fl" type="continuous">
+    <origin xyz="0.24647 0.25814 0.07708" rpy="0 0 0" />
+    <parent link="chassis" />
+    <child link="azimuth_fl" />
+    <axis xyz="0 0 1" />
+    <limit effort="1000" velocity="1000" />
+  </joint>
+  <joint name="drive_fl" type="continuous">
+    <origin xyz="0 0 -0.036" rpy="0 0 0" />
+    <parent link="azimuth_fl" />
+    <child link="wheel_fl" />
+    <axis xyz="0 1 0" />
+    <limit effort="1000" velocity="1000" />
+  </joint>
+  <link name="azimuth_fr">
+    <inertial>
+      <origin xyz="0 0 -0.01905" rpy="0 0 0" />
+      <mass value="0.444995" />
+      <inertia ixx="0.000299534" ixy="0" ixz="0" iyy="0.000323458" iyz="0" izz="0.000299534" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0.02286 -0.01905" />
+      <geometry>
+        <box size="0.06096 0.00762 0.0508" />
+      </geometry>
+      <material name="dark">
+        <color rgba="0.15 0.15 0.15 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 -0.02286 -0.01905" />
+      <geometry>
+        <box size="0.06096 0.00762 0.0508" />
+      </geometry>
+      <material name="dark">
+        <color rgba="0.15 0.15 0.15 1" />
+      </material>
+    </visual>
+  </link>
+  <link name="wheel_fr">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="0.201336" />
+      <inertia ixx="9.83083e-05" ixy="0" ixz="0" iyy="0.000147661" iyz="0" izz="9.83083e-05" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="1.5708 0 0" />
+      <geometry>
+        <cylinder radius="0.04108" length="0.04103" />
+      </geometry>
+      <material name="tread">
+        <color rgba="0.05 0.05 0.05 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <sphere radius="0.04108" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="steer_fr" type="continuous">
+    <origin xyz="0.24647 -0.25814 0.07708" rpy="0 0 0" />
+    <parent link="chassis" />
+    <child link="azimuth_fr" />
+    <axis xyz="0 0 1" />
+    <limit effort="1000" velocity="1000" />
+  </joint>
+  <joint name="drive_fr" type="continuous">
+    <origin xyz="0 0 -0.036" rpy="0 0 0" />
+    <parent link="azimuth_fr" />
+    <child link="wheel_fr" />
+    <axis xyz="0 1 0" />
+    <limit effort="1000" velocity="1000" />
+  </joint>
+  <link name="azimuth_bl">
+    <inertial>
+      <origin xyz="0 0 -0.01905" rpy="0 0 0" />
+      <mass value="0.444995" />
+      <inertia ixx="0.000299534" ixy="0" ixz="0" iyy="0.000323458" iyz="0" izz="0.000299534" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0.02286 -0.01905" />
+      <geometry>
+        <box size="0.06096 0.00762 0.0508" />
+      </geometry>
+      <material name="dark">
+        <color rgba="0.15 0.15 0.15 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 -0.02286 -0.01905" />
+      <geometry>
+        <box size="0.06096 0.00762 0.0508" />
+      </geometry>
+      <material name="dark">
+        <color rgba="0.15 0.15 0.15 1" />
+      </material>
+    </visual>
+  </link>
+  <link name="wheel_bl">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="0.201336" />
+      <inertia ixx="9.83083e-05" ixy="0" ixz="0" iyy="0.000147661" iyz="0" izz="9.83083e-05" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="1.5708 0 0" />
+      <geometry>
+        <cylinder radius="0.04108" length="0.04103" />
+      </geometry>
+      <material name="tread">
+        <color rgba="0.05 0.05 0.05 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <sphere radius="0.04108" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="steer_bl" type="continuous">
+    <origin xyz="-0.23471 0.25814 0.07708" rpy="0 0 0" />
+    <parent link="chassis" />
+    <child link="azimuth_bl" />
+    <axis xyz="0 0 1" />
+    <limit effort="1000" velocity="1000" />
+  </joint>
+  <joint name="drive_bl" type="continuous">
+    <origin xyz="0 0 -0.036" rpy="0 0 0" />
+    <parent link="azimuth_bl" />
+    <child link="wheel_bl" />
+    <axis xyz="0 1 0" />
+    <limit effort="1000" velocity="1000" />
+  </joint>
+  <link name="azimuth_br">
+    <inertial>
+      <origin xyz="0 0 -0.01905" rpy="0 0 0" />
+      <mass value="0.444995" />
+      <inertia ixx="0.000299534" ixy="0" ixz="0" iyy="0.000323458" iyz="0" izz="0.000299534" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0.02286 -0.01905" />
+      <geometry>
+        <box size="0.06096 0.00762 0.0508" />
+      </geometry>
+      <material name="dark">
+        <color rgba="0.15 0.15 0.15 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 -0.02286 -0.01905" />
+      <geometry>
+        <box size="0.06096 0.00762 0.0508" />
+      </geometry>
+      <material name="dark">
+        <color rgba="0.15 0.15 0.15 1" />
+      </material>
+    </visual>
+  </link>
+  <link name="wheel_br">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="0.201336" />
+      <inertia ixx="9.83083e-05" ixy="0" ixz="0" iyy="0.000147661" iyz="0" izz="9.83083e-05" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="1.5708 0 0" />
+      <geometry>
+        <cylinder radius="0.04108" length="0.04103" />
+      </geometry>
+      <material name="tread">
+        <color rgba="0.05 0.05 0.05 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <sphere radius="0.04108" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="steer_br" type="continuous">
+    <origin xyz="-0.23471 -0.25814 0.07708" rpy="0 0 0" />
+    <parent link="chassis" />
+    <child link="azimuth_br" />
+    <axis xyz="0 0 1" />
+    <limit effort="1000" velocity="1000" />
+  </joint>
+  <joint name="drive_br" type="continuous">
+    <origin xyz="0 0 -0.036" rpy="0 0 0" />
+    <parent link="azimuth_br" />
+    <child link="wheel_br" />
+    <axis xyz="0 1 0" />
+    <limit effort="1000" velocity="1000" />
+  </joint>
+</robot>

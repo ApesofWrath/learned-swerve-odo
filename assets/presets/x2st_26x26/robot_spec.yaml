@@ -1,0 +1,53 @@
+name: x2st_26x26
+frame_length_x: 0.6604
+frame_width_y: 0.6604
+tube_bottom_z: 0.085725
+bumper_thickness: 0.08255
+bumper_height: 0.127
+bumper_z_bottom: 0.0635
+module_pos:
+- - 0.2794
+  - 0.2794
+- - 0.2794
+  - -0.2794
+- - -0.2794
+  - 0.2794
+- - -0.2794
+  - -0.2794
+steer_zero_offset:
+- 0.0
+- 0.0
+- 0.0
+- 0.0
+wheel_radius: 0.044449999999999996
+wheel_width: 0.044449999999999996
+tread: wcp_molded_high_grip
+mass: 58.967
+com_xyz:
+- 0.0
+- 0.0
+- 0.11287
+imu_xyz:
+- 0.0
+- 0.0
+- 0.09144
+ballast_z: 0.1143
+spawn_height: -0.0
+drive_motor: kraken_x60_foc
+drive_ratio: 4.6667
+couple_ratio: 1.5556
+drive_efficiency: 0.92
+drive_gear_inertia: 9.38e-05
+drive_stator_limit: 80.0
+drive_supply_limit: 40.0
+steer_motor: kraken_x44_foc
+steer_ratio: 25.9
+steer_efficiency: 0.85
+steer_gear_inertia: 0.0004
+steer_stator_limit: 40.0
+steer_supply_limit: 30.0
+drive_kp: 40.0
+steer_kp: 2000.0
+steer_kd: 14.0
+urdf_path: assets/presets/x2st_26x26/robot.urdf
+base_link: chassis
